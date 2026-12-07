@@ -1,19 +1,42 @@
-# Linear Regression
+# 01 — Linear Regression
 
-## Learning Goal
+## Overview
 
-Understand, implement and evaluate linear regression
-using Python and NumPy.
+This module documents my independent study of linear regression
+using Stanford CS229 public materials.
 
-## Planned Work
+## Learning Objectives
 
-- [ ] Explain the model and its assumptions.
-- [ ] Derive the cost function and gradients.
-- [ ] Implement training and prediction.
+- Understand supervised learning and regression.
+- Explain the role of model parameters.
+- Understand the squared-error cost function.
+- Derive the gradients.
+- Implement gradient descent with Python and NumPy.
+- Evaluate and explain the results.
+
+## Chapter Contents
+
+- [Theory and personal notes](theory.md)
+- [Exercises and solutions](exercises.md)
+
+## Progress
+
+- [ ] Study the relevant lectures and notes.
+- [ ] Explain the mathematical model.
+- [ ] Derive the gradients independently.
+- [ ] Complete the exercises.
+- [ ] Implement the model with NumPy.
 - [ ] Verify the implementation.
-- [ ] Compare with scikit-learn.
-- [ ] Run an experiment and discuss the results.
+- [ ] Document an experiment and its limitations.
+
+## Implementation and Results
+
+Code, figures and measured results will be added progressively.
 
 ## Status
 
 Planned.
+
+## Reference
+
+[Stanford CS229 — Public course materials](https://see.stanford.edu/Course/CS229)
