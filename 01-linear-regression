@@ -1,0 +1,19 @@
+# Linear Regression
+
+## Learning Goal
+
+Understand, implement and evaluate linear regression
+using Python and NumPy.
+
+## Planned Work
+
+- [ ] Explain the model and its assumptions.
+- [ ] Derive the cost function and gradients.
+- [ ] Implement training and prediction.
+- [ ] Verify the implementation.
+- [ ] Compare with scikit-learn.
+- [ ] Run an experiment and discuss the results.
+
+## Status
+
+Planned.
